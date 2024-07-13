@@ -24,6 +24,11 @@ nbstripout --install
 
 プロジェクトごとにメタデータのトラッキングを無視するためには、プロジェクトの `.gitattributes` ファイルを設定します。このファイルをプロジェクトのルートディレクトリに作成し、以下の内容を追加します。
 
+```bash
+touch .gitattributes
+open .gitattributes
+```
+
 ```plaintext
 *.ipynb filter=stripoutput
 ```
