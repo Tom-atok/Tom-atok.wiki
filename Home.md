@@ -6,6 +6,7 @@ Welcome to the Tom-atok wiki!
 
 ## GPT活用
 - [Python-PandasでのデータサンプリングとChatGPTを使ったデータ操作](Python-PandasでのデータサンプリングとChatGPTを使ったデータ操作)
+- [ChatGPTに wikiを書かせるpractice](ChatGPTに wikiを書かせるpractice)
 
 ## Google Workspace
 - [Googleグループのグループメールアドレスからメールを送信する手順](Googleグループのグループメールアドレスからメールを送信する手順)
