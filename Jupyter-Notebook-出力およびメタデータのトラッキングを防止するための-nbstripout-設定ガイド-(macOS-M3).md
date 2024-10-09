@@ -55,6 +55,9 @@ def remove_metadata(notebook):
 #### `.gitattributes` の設定
 
 `.gitattributes` ファイルに以下の内容を追加してフィルターを適用します。
+```bash
+open .gitattributes
+```
 
 ```plaintext
 *.ipynb filter=remove_metadata
@@ -63,6 +66,10 @@ def remove_metadata(notebook):
 次に、Git の設定ファイル `.git/config` に以下のフィルター定義を追加します。
 
 #### `.git/config`
+```bash
+open .git/config
+```
+
 
 ```plaintext
 [filter "remove_metadata"]
