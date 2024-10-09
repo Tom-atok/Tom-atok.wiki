@@ -32,7 +32,7 @@ cd my_project
 `venv`モジュールを使用して仮想環境を作成します。以下のコマンドで仮想環境を作成します。ここでは仮想環境の名前を`venv`としています。
 
 ```bash
-python3 -m venv venv
+python3 -m venv .venv
 ```
 
 ### 3. 仮想環境のアクティベート
@@ -40,7 +40,7 @@ python3 -m venv venv
 作成した仮想環境をアクティブにします。
 
 ```bash
-source venv/bin/activate
+source .venv/bin/activate
 ```
 
 - 仮想環境がアクティブになると、ターミナルのプロンプトに`(venv)`が表示されます。
