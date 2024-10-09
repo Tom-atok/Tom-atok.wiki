@@ -34,14 +34,14 @@ open .gitattributes
 ```
 
 次に、フィルターを定義するためにプロジェクト内にフィルタースクリプトを追加します。プロジェクトのルートディレクトリに `filters/` ディレクトリを作成し、その中に `remove_metadata.py` ファイルを作成します。
-
-#### `remove_metadata.py`
 ```bash
 mkdir filters
 touch filters/remove_metadata.py
 open filters/remove_metadata.py
 ```
 
+
+#### `remove_metadata.py`
 ```python
 import nbformat
 
