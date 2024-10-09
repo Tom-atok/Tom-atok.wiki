@@ -5,6 +5,7 @@
 # IT hack
 ## Python
 - [Jupyter-Notebook-出力およびメタデータのトラッキングを防止するための-nbstripout-設定ガイド-(macOS-M3)](Jupyter-Notebook-出力およびメタデータのトラッキングを防止するための-nbstripout-設定ガイド-(macOS-M3))
+- [Pythonで仮想環境を作成し、pipを使用する方法（Mac向け）](Pythonで仮想環境を作成し、pipを使用する方法（Mac向け）)
 
 ## GPT活用
 - [Python-PandasでのデータサンプリングとChatGPTを使ったデータ操作](Python-PandasでのデータサンプリングとChatGPTを使ったデータ操作)
