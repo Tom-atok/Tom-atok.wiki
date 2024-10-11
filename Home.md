@@ -12,6 +12,9 @@
 - [プロジェクトのルートディレクトリを簡単に指定するPythonスクリプト](プロジェクトのルートディレクトリを簡単に指定するPythonスクリプト)
 - [Seabornを用いた統計量の可視化チートシート](Seabornを用いた統計量の可視化チートシート)
 
+## Linuxコマンド
+- [大容量ファイルの転送と再開方法 (rsync)](大容量ファイルの転送と再開方法 (rsync))
+
 ## GPT活用
 - [Python-PandasでのデータサンプリングとChatGPTを使ったデータ操作](Python-PandasでのデータサンプリングとChatGPTを使ったデータ操作)
 - [ChatGPTに-wikiを書かせるpractice](ChatGPTに-wikiを書かせるpractice)
