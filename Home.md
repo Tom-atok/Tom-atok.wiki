@@ -26,7 +26,7 @@
 - [Gitとは？非エンジニアにおすすめしたい時の基礎知識ページ](Gitとは？非エンジニアにおすすめしたい時の基礎知識ページ)
 
 ### GitHub
-- [GitHub Pages_GitHubを用いたお手軽なwebページ作成](GitHub Pages_GitHubを用いたお手軽なwebページ作成)
+- [GitHub Pages GitHubを用いたお手軽なwebページ作成](GitHub-Pages_GitHubを用いたお手軽なwebページ作成)
 
 ## Markdown
 - [なぜMarkdownなのか？シンプルで効率的な文章作成ツール](なぜMarkdownなのか？シンプルで効率的な文章作成ツール)
