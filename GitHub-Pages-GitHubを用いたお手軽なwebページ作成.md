@@ -1,4 +1,4 @@
-# GitHub Pages_GitHubを用いたお手軽なwebページ作成
+# GitHub Pages GitHubを用いたお手軽なwebページ作成
 
 ## 1. GitHubとは？
 
