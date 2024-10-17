@@ -27,10 +27,10 @@
 
 ### GitHub
 - [GitHub Pages GitHubを用いたお手軽なwebページ作成](GitHub-Pages-GitHubを用いたお手軽なwebページ作成)
+- [GitHub PagesでのMarkdownの活用方](GitHub-PagesでのMarkdownの活用方)
 
 ## Markdown
 - [なぜMarkdownなのか？シンプルで効率的な文章作成ツール](なぜMarkdownなのか？シンプルで効率的な文章作成ツール)
-- [GitHub PagesでのMarkdownの活用方](GitHub-PagesでのMarkdownの活用方)
 
 ## そのほか便利ツール
 - [Zoteroの使い方ガイド](Zoteroの使い方ガイド)
