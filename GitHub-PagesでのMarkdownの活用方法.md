@@ -1,8 +1,20 @@
-## GitHub PagesでのMarkdownの活用方法
 
+## GitHub PagesでのMarkdownの活用方法
 Markdownは、GitHub Pagesでウェブサイトを作成する際にも非常に有用です。以下に、GitHub PagesにおけるMarkdownの使用方法について説明します。
 
 Markdownの基本的な情報については、[なぜMarkdownなのか？シンプルで効率的な文章作成ツール](なぜMarkdownなのか？シンプルで効率的な文章作成ツール)をご覧ください。
+
+### 目次
+- [1. GitHub PagesでのMarkdownファイルの利用](#1-github-pagesでのmarkdownファイルの利用)
+- [2. READMEファイルとしての利用](#2-readmeファイルとしての利用)
+- [3. Jekyllと組み合わせたサイトの構築](#3-jekyllと組み合わせたサイトの構築)
+- [4. 公開ブランチでのMarkdownの管理](#4-公開ブランチでのmarkdownの管理)
+- [5. GitHub PagesでのMarkdown使用時の注意点](#5-github-pagesでのmarkdown使用時の注意点)
+  - [5.1 パスとは？](#51-パスとは)
+  - [5.2 リンクの相対パスの書き方](#52-リンクの相対パスの書き方)
+  - [5.3 画像ファイルの取り扱い](#53-画像ファイルの取り扱い)
+  - [5.4 レポジトリの構成](#54-レポジトリの構成)
+  - [5.5 プレビューの確認](#55-プレビューの確認)
 
 ### 1. GitHub PagesでのMarkdownファイルの利用
 
@@ -23,7 +35,6 @@ GitHub Pagesを使う場合、通常は`main`または`gh-pages`ブランチが�
 ### 5. GitHub PagesでのMarkdown使用時の注意点
 
 #### 5.1 パスとは？
-
 **パス**とは、ファイルやフォルダがどこにあるかを示す道筋のことです。コンピュータは、このパスを使って目的のファイルにアクセスします。
 
 - **絶対パス**: ファイルの完全な場所を示すパスです。例えば、`C:/Users/Username/Documents/file.txt` のように、ファイルシステム全体の中での場所を示します。
