@@ -22,6 +22,11 @@
 ## Google Workspace
 - [Googleグループのグループメールアドレスからメールを送信する手順](Googleグループのグループメールアドレスからメールを送信する手順)
 
+## Git
+
+### GitHub
+- [GitHub Pages：GitHubを用いたお手軽なwebページ作成](GitHub Pages：GitHubを用いたお手軽なwebページ作成)
+
 ## Markdown
 - [なぜMarkdownなのか？シンプルで効率的な文章作成ツール](なぜMarkdownなのか？シンプルで効率的な文章作成ツール)
 
