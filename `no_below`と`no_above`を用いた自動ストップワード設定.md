@@ -6,6 +6,9 @@
 詳しい仕様や，最新の状況については公式のAPI仕様書を参照してください。
 [https://tedboy.github.io/nlps/generated/generated/gensim.corpora.Dictionary.filter_extremes.html](https://tedboy.github.io/nlps/generated/generated/gensim.corpora.Dictionary.filter_extremes.html)
 
+gensim Dictionaryの技術的な詳細については以下のブログ記事で簡潔に日本語でまとめられていますので、ぜひご参考になさってください。
+[https://qiita.com/suzuki_sh/items/becc3202b21f4e0c0ab3](https://qiita.com/suzuki_sh/items/becc3202b21f4e0c0ab3)
+
 ## `no_below`と`no_above`の概要
 
 ### `no_below`
