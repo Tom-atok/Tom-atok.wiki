@@ -1,6 +1,9 @@
 # `no_below`と`no_above`を用いた自動ストップワード設定
-
+2024/10/25 更新
 **Bag of Words (BoW)** モデルを用いたテキスト分析では、形態素解析後に不要な単語（ストップワード）を除去することが重要です。従来は手動でストップワードを指定する必要がありましたが、`no_below`と`no_above`といった自動フィルタリング手法を活用することで、これを効率化できます。本記事では、これらのパラメータの概要、使用方法、適用が有用な分析ケース、適用を避けるべきシナリオ、及び注意点について詳しく解説します。
+
+詳しい仕様や，最新の状況については公式のAPI仕様書を参照してください。
+[https://tedboy.github.io/nlps/generated/generated/gensim.corpora.Dictionary.filter_extremes.html](https://tedboy.github.io/nlps/generated/generated/gensim.corpora.Dictionary.filter_extremes.html)
 
 ## `no_below`と`no_above`の概要
 
